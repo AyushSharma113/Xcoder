@@ -116,7 +116,7 @@ describe("CLI interaction and lifecycle", () => {
     assert.equal(closed, true);
   });
 
-  it("handles non-XcoderModelError gracefully and recovers for subsequent inputs", async () => {
+    it("handles non-XcoderModelError gracefully and recovers for subsequent inputs", async () => {
     const inputs = ["Trigger generic error", "Second query", "/exit"];
     let inputIndex = 0;
 
@@ -144,3 +144,7 @@ describe("CLI interaction and lifecycle", () => {
     assert.equal(history[1].content, "Recovered successfully");
   });
 });
+
+
+
+
